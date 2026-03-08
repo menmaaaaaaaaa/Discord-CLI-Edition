@@ -73,10 +73,15 @@ python main.py
 ・まれにメッセージ受信が遅れることがあります
 
 📁 Directory Structure / ディレクトリ構成
+
 コード
+
 discord-cli-edition/
+
 ├── main.py
-├── logs/        ← 空フォルダ（ログがここに保存されます）
+
+├── logs/  ← 空フォルダ（ログがここに保存されます）
+
 └── README.md
 
 📜 License / ライセンス
